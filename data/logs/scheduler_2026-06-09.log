@@ -1,0 +1,8 @@
+2026/06/09 13:44:12 [INFO] Cron Scheduler 启动中...
+2026/06/09 13:44:12 [INFO] 通知管理器已初始化
+2026/06/09 13:44:12 [INFO] Cron Scheduler 服务启动在 :8085
+2026/06/09 13:44:12 [INFO] CLI用法: ./cron-scheduler task list
+2026/06/09 13:44:15 [INFO] Cron Scheduler 启动中...
+2026/06/09 13:44:15 [INFO] 通知管理器已初始化
+2026/06/09 13:44:15 [INFO] Cron Scheduler 服务启动在 :8085
+2026/06/09 13:44:15 [INFO] CLI用法: ./cron-scheduler task list
